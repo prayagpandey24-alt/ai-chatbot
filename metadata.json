@@ -1,0 +1,6 @@
+{
+  "name": "IntelliChat – AI Chatbot Assistant",
+  "description": "Ask. Learn. Explore. A modern AI chatbot assistant powered by Google Gemini with persistent chat history, syntax-highlighted code blocks, and English & Hinglish support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
